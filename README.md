@@ -9,8 +9,6 @@
 
 ### 🛠️ التقنيات ولغات البرمجة
 
-<img src="https://shields.io" alt="Android" />
-<img src="https://shields.io" alt="Kotlin" />
-<img src="https://shields.io" alt="Java" />
+**`📱 Android`** • **`🟣 Kotlin`** • **`☕ Java`**
 
 </div>
