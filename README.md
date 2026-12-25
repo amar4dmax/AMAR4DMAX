@@ -8,8 +8,9 @@
 ---
 
 ### 🛠️ التقنيات ولغات البرمجة
-![Android](https://shields.io)
-![Kotlin](https://shields.io)
-![Java](https://shields.io)
+
+<img src="https://shields.io" alt="Android" />
+<img src="https://shields.io" alt="Kotlin" />
+<img src="https://shields.io" alt="Java" />
 
 </div>
