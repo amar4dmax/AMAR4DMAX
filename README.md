@@ -1,16 +1,15 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**amar4dmax/AMAR4DMAX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 مرحباً بك في مساحة AMAR4DMAX
+### Android App Creator & Creative Designer
 
-Here are some ideas to get you started:
+أصنع تطبيقات أندرويد مبتكرة من الفكرة إلى التصميم والتنفيذ؛ أجمع فيها بين الأداء السريع، التجربة السلسة، واللمسة البصرية العصرية.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ التقنيات ولغات البرمجة
+![Android](https://shields.io)
+![Kotlin](https://shields.io)
+![Java](https://shields.io)
+
+</div>
